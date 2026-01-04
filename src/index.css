@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+  --darkest-gray: rgb(5, 5, 5);
+  --very-dark-gray: rgb(10, 10, 11);
+  --dark-gray-1: rgb(15, 15, 16);
+  --dark-gray-2: rgb(15, 15, 16);
+  --almost-black: rgb(18, 18, 18);
+  --dark-gray-3: rgb(20, 20, 21);
+  --dark-gray-4: rgb(25, 25, 26);
+  --border-color: rgb(32, 32, 33);
+  --dark-gray-6: rgb(40, 40, 42);
+  --dark-gray-7: rgb(45, 45, 47);
+  --medium-gray: rgb(102, 102, 102);
+  --light-gray-1: rgb(117, 117, 117);
+  --light-gray-2: rgb(153, 153, 153);
+  --light-gray-3: rgb(204, 204, 204);
+  --very-light-gray: rgb(230, 230, 230);
+  --white: rgb(255, 255, 255);
+  
+  --font-space-grotesk: 'Space Grotesk', sans-serif;
+}
+
+*{
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-space-grotesk), -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  scroll-behavior: smooth;
+  background-color: var(--darkest-gray);
+  color: var(--very-light-gray);
+  padding: 0;
+  margin: 0;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--darkest-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--dark-gray-6);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--dark-gray-7);
+}
